@@ -7,7 +7,7 @@ My hands-on path from NumPy basics to building and fine-tuning LLMs. All code is
 | Folder | Topic | Status |
 |---|---|---|
 | 01_Python_for_ML | NumPy, Pandas for ML | Done |
-| 02_Maths_Basics | Vectors, matrices, gradients | Not started |
+| 02_Maths_Basics | Vectors, matrices, gradients | In Progress |
 | 03_Neural_Networks | How networks learn | Not started |
 | 04_PyTorch | Tensors, autograd, training loops | Not started |
 | 05_Transformers | Attention, embeddings, architecture | Not started |
