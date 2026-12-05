@@ -8,8 +8,8 @@ My hands-on path from NumPy basics to building and fine-tuning LLMs. All code is
 |---|---|---|
 | 01_Python_for_ML | NumPy, Pandas for ML | Done |
 | 02_Maths_Basics | Vectors, matrices, gradients | Done |
-| 03_Neural_Networks | How networks learn | In Progress |
-| 04_PyTorch | Tensors, autograd, training loops | Not started |
+| 03_Neural_Networks | How networks learn | Done |
+| 04_PyTorch | Tensors, autograd, training loops | In Progress |
 | 05_Transformers | Attention, embeddings, architecture | Not started |
 | 06_Build_GPT | A small GPT from scratch | Not started |
 | 07_Finetuning | LoRA on open models | Not started |
