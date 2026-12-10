@@ -2,3 +2,4 @@
 .vs/
 .ipynb_checkpoints/
 __pycache__/
+*.pt
